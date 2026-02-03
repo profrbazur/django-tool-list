@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Internal Tool Directory{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        header { margin-bottom: 20px; }
+        .container { max-width: 900px; margin: auto; }
+        .card { border: 1px solid #ddd; padding: 15px; border-radius: 10px; margin-bottom: 10px; }
+        .cloud { color: #0077cc; font-weight: bold; } /* blue */
+        .local { color: #1b7f3a; font-weight: bold; } /* green */
+        .muted { color: #666; }
+        a { text-decoration: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Internal Tool Directory</h1>
+        <p class="muted">Track tools used by each department (MVT + Admin + DB + Conditional Templates)</p>
+        <hr />
+    </header>
+
+    {% block content %}{% endblock %}
+</div>
+</body>
+</html>
